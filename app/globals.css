@@ -1,0 +1,57 @@
+:root {
+  --accent: #2d8cff;
+  --bg: #f8f9fc;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: var(--bg);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: white;
+}
+
+.hero {
+  height: 80vh;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  background: rgba(255,255,255,0.95);
+  padding: 40px;
+  border-radius: 16px;
+  margin-left: 5%;
+}
+
+.cta {
+  background: var(--accent);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+}
+
+.site-footer {
+  padding: 40px;
+  background: #111;
+  color: white;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+}
+
+.loi25 {
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
